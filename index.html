@@ -2429,6 +2429,81 @@ Error generating stack: `+e.message+`
   .rose-arcade[data-chapter="bench"] .rose-board .rose-genTimer {bottom:22px}
 }
 </style>
+<style id="formato-em-pe">
+@media (orientation: portrait) and (max-width: 500px) {
+  .rose-arcade[data-chapter="bench"] .rose-board {--rose-board-cell:clamp(60px,17.5vw,77px)}
+
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChip[data-state="current"] {height:120px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChip .rose-clientFrame {width:64px;height:67px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChip .rose-clientFrame img {object-position:center}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChipBody {min-height:46px;grid-template-columns:minmax(0,1fr) 34px;grid-template-rows:minmax(0,auto) minmax(0,auto);gap:1px 2px;padding:3px 4px 2px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChipBody strong {grid-area:1/1;font-size:11px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChipTool {display:contents}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChipTool .rose-icon {grid-area:1/2/3/3;width:34px;height:34px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChipTool>span {grid-area:2/1;font-size:9px;line-height:1.1;color:#4b2b36;white-space:normal}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChipTool>span .rose-orderReward {margin:0 0 0 2px;font-size:8px}
+}
+@media (orientation: landscape) and (max-width: 1000px) and (max-height: 550px) and (pointer: coarse) {
+  .glow-game:has(.rose-arcade[data-chapter="bench"]) {width:min(100%,390px);margin-inline:auto}
+  body:has(.rose-arcade[data-chapter="bench"]) {background:#d4e9db}
+  .rose-arcade[data-chapter="bench"] .rose-hud {position:relative;gap:6px}
+  .rose-arcade[data-chapter="bench"] .rose-hud h1 {position:absolute;left:50%;top:0;transform:translateX(-50%);width:auto;height:auto;clip-path:none;overflow:visible;white-space:nowrap}
+  .rose-arcade[data-chapter="bench"] .rose-hud .rose-counters {margin-inline:auto}
+  .rose-arcade[data-chapter="bench"] .rose-stage .rose-activityStrip .rose-activityCard strong {font-size:11px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChipBody strong {font-size:10.5px}
+  .rose-arcade[data-chapter="bench"] .rose-board :is(.rose-lockBadge,.rose-pieceLevel,.rose-generatorLevel,.rose-genTimer) {font-size:11px}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-generatorCell .rose-generatorLabel {font-size:10.75px}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-generatorArt:has(.rose-genShowcase) {width:70px}
+
+  .glow-game:has(.rose-arcade[data-chapter="bench"]) {
+    padding-inline: max(3px, env(safe-area-inset-left)) max(3px, env(safe-area-inset-right));
+    min-height: 100dvh;
+  }
+  .rose-arcade[data-chapter="bench"] .rose-hud {margin-bottom:4px}
+  .rose-arcade[data-chapter="bench"] .rose-stageTop {padding-block:2px}
+  .rose-arcade[data-chapter="bench"] .rose-stage .rose-activityStrip {padding-block:1px 2px}
+  .rose-arcade[data-chapter="bench"] .rose-stage .rose-activityStrip .rose-activityCard {min-height:44px}
+  .rose-arcade[data-chapter="bench"] .rose-orders {padding-block:2px 3px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChip[data-state="current"] {height:68px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChip .rose-clientFrame {width:52px;height:45px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChip .rose-clientFrame img {object-position:50% 78%}
+  .rose-arcade[data-chapter="bench"] .rose-orderChip .rose-readyFlag {top:5px}
+  .rose-arcade[data-chapter="bench"] .rose-work {padding-inline:1px}
+  .rose-arcade[data-chapter="bench"] .rose-board {--rose-board-cell:68px}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-tile>.rose-icon {max-width:75px;max-height:77px}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-generatorArt:has(.rose-genShowcase) {width:clamp(45px,18vw,78px)}
+  .rose-arcade[data-chapter="bench"] .rose-hud {padding-top:23px}
+  .rose-arcade[data-chapter="bench"] .rose-hud h1 {font-size:19px;line-height:21px}
+  .rose-arcade[data-chapter="bench"] .rose-board :is(.rose-tile[data-piece=""],.rose-tile[data-piece]:not([data-piece=""]),.rose-generator[data-generator],.rose-tile.rose-locked:not([data-drop="valid"])) {background:#adc9e9;border-color:#345779}
+  .rose-arcade[data-chapter="bench"] .rose-board :is(.rose-tile[data-piece=""],.rose-tile[data-piece]:not([data-piece=""]),.rose-tile.rose-locked:not([data-drop="valid"])):nth-child(even),.rose-arcade[data-chapter="bench"] .rose-board .rose-generatorCell:nth-child(even) .rose-generator {background:#99bbdf}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-tile.rose-locked:not([data-drop="valid"]) {background:#8baed6;border:1px solid #345779}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-tile.rose-locked:not([data-drop="valid"]):nth-child(even) {background:#86a9d1}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-tile.rose-locked>.rose-icon {opacity:.94;filter:drop-shadow(0 2px 1px #223e6b80)}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-tile>.rose-icon {filter:saturate(1.18) contrast(1.06) drop-shadow(0 2px 1px #223e6b80)}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-tile[data-evolution="true"]>.rose-evolutionArt {width:min(90%,65px)}
+  .rose-arcade[data-chapter="bench"] .rose-board :is(.rose-lockBadge,.rose-pieceLevel,.rose-generatorLevel,.rose-genTimer) {font-size:clamp(10px,2.85vw,13px);font-weight:900;line-height:1;background:#192e4b;color:#fff;border-color:#fff}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-generatorCell .rose-generatorLabel {max-width:calc(100% - 24px);font-size:clamp(10px,2.75vw,12px);line-height:1.15;background:#f4f8ff;color:#162e4b}
+  .rose-arcade[data-chapter="bench"] .rose-board [data-window="active"] .rose-genTimer {background:#164637;color:#fff}
+  .rose-arcade[data-chapter="bench"] .rose-board [data-window="cooldown"] .rose-genTimer {background:#5b321f;color:#fff}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-tile[aria-pressed="true"] {outline:3px solid #fff7cf;outline-offset:-4px;box-shadow:inset 0 0 0 5px #233f5d}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-tile.rose-locked[data-drop="valid"] {background:#8baed6;border-color:#345779}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-generatorCell .rose-generatorLabel {max-width:100%}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-genTimer {bottom:22px}
+  .rose-arcade[data-chapter="bench"] .rose-stageTop .rose-stagePill{font-size:11px}
+  .rose-arcade[data-chapter="bench"] .rose-board :is(.rose-lockBadge,.rose-pieceLevel,.rose-generatorLevel,.rose-genTimer){font-size:11px}
+  .rose-arcade[data-chapter="bench"] .rose-board .rose-generatorCell .rose-generatorLabel{font-size:10.75px}
+
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChip[data-state="current"] {height:120px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChip .rose-clientFrame {width:64px;height:67px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChip .rose-clientFrame img {object-position:center}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChipBody {min-height:46px;grid-template-columns:minmax(0,1fr) 34px;grid-template-rows:minmax(0,auto) minmax(0,auto);gap:1px 2px;padding:3px 4px 2px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChipBody strong {grid-area:1/1;font-size:11px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChipTool {display:contents}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChipTool .rose-icon {grid-area:1/2/3/3;width:34px;height:34px}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChipTool>span {grid-area:2/1;font-size:9px;line-height:1.1;color:#4b2b36;white-space:normal}
+  .rose-arcade[data-chapter="bench"] .rose-orders .rose-orderChipTool>span .rose-orderReward {margin:0 0 0 2px;font-size:8px}
+}
+</style>
 </head>
   <body>
     <div id="root"></div>
